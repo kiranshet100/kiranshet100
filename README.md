@@ -2,13 +2,14 @@
 <p align="center"><strong>AI engineer &nbsp;·&nbsp; Full-stack developer &nbsp;·&nbsp; India</strong></p>
 
 <p align="center">
-  <a href="https://kiran-g-shet.vercel.app/">Portfolio</a> &nbsp; / &nbsp;
+  <a href="https://kiranshet.vercel.app/">Portfolio</a> &nbsp; / &nbsp;
+  <a href="https://kiranshet.vercel.app/Kiran-G-Shet-AI-Engineer.pdf">Résumé (PDF)</a> &nbsp; / &nbsp;
   <a href="#live-projects">Live projects</a> &nbsp; / &nbsp;
   <a href="https://www.linkedin.com/in/kiranshet100/">LinkedIn</a> &nbsp; / &nbsp;
   <a href="mailto:kiranshet100@gmail.com">Email</a>
 </p>
 
-<a href="https://kiran-g-shet.vercel.app/"><img src="./assets/rome.webp" width="100%" alt="Pixel art of a sunlit Roman promenade overlooking the Colosseum. Open Kiran’s portfolio."></a>
+<a href="https://kiranshet.vercel.app/"><img src="./assets/rome.webp" width="100%" alt="Pixel art of a sunlit Roman promenade overlooking the Colosseum. Open Kiran’s portfolio."></a>
 
 I train small language models in PyTorch and build AI applications with TypeScript, Next.js and PostgreSQL.
 
@@ -46,5 +47,5 @@ I tested Qwen 1.5B on 50 BIRD questions using SQLite. After single-turn GRPO tra
 <p align="center">
   <strong>Working on an AI product?</strong><br>
   <a href="mailto:kiranshet100@gmail.com">kiranshet100@gmail.com</a> &nbsp; · &nbsp;
-  <a href="https://kiran-g-shet.vercel.app/work/">Browse all my work ↗</a>
+  <a href="https://kiranshet.vercel.app/work/">Browse all my work ↗</a>
 </p>
